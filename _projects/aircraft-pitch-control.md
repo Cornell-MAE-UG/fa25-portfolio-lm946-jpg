@@ -20,6 +20,8 @@ image: /assets/images/apc.png
 | Linear-model error (peak pitch angle) | 0.8% for a 1° doublet; 7.8% for a 10° doublet |
 | Steady state after a held −1° elevator step | Δα = +1.351° in both models; speed drop 21.6 ft/s (linear) vs. 18.4 ft/s (nonlinear) |
 
+<br>
+
 **MAE 3260 concepts used:** state space, block diagrams, steady-state behavior (final-value theorem), and stability from eigenvalues. Across the whole team project: feedback control law, command following, and disturbance rejection.
 
 ---
