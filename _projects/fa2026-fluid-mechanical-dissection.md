@@ -70,8 +70,7 @@ I presented the CAD model in the video, walked through the components of the ass
 | Inlet | 60 rear slots, each 14 × 3.6 mm, for about **2,980 mm²** of open area |
 | Outlet | Grille 10 × 2.25 × 0.6 in, 6 slats and 3 ribs, for about **10,200 mm²** of open area |
 | Motor | SUFAN SUBL3725SH brushless DC motor, rated 12 V, 0.12 A (1.44 W) |
-
-
+<div class="mb-4"></div>
 **Parametric Flow Model (MATLAB):** I developed a MATLAB model of the flow through the cross-section of the fan  using geometrical input parameters, and used it in the video explaining the fluid mechanics of the fan.  This model was presented on a projector. 
 
 **On-Camera Presentation:** I presented my section of the vidoe on camera and explained yhr fluid mechais behind the fan. I talked about he control volume and conservation of mass acroso the fan, the flow path through both passes of the blade row , how the housing tongue pins the eccentric vortex in place, how loss occurs, the deceleration in the widening passage, and the flow separtion near the grilles.
