@@ -17,7 +17,7 @@ For the Fluid Mechanical Dissection, our group disassembled a portable tower fan
 
 ---
 
-## The Fluid-Mechanical Dissection video
+## The Fluid Mechanical Dissection video
 
 <div class="ratio ratio-16x9 mb-3">
   <iframe src="https://www.youtube.com/embed/FUiYrONr2lo" title="Fluid-Mechanical Dissection: cross-flow tower fan" allowfullscreen></iframe>
@@ -109,7 +109,7 @@ The impeller is rotationally symmetric so the blades alone do not determine wher
 
 ---
 
-## Fluid-Mechanical Analysis
+## Fluid Mechanical Analysis
 
 The analysis below was presented in the video. The calculations and graphs were produced by Olivia, and the script was developed by the team.
 
