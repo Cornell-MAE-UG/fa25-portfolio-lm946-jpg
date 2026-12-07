@@ -63,14 +63,17 @@ I presented the CAD model in the video, walked through the components of the ass
 
 | Part | Value |
 |---|---|
-| Impeller | Outer Ø 44.5 mm (1.75 in), 226 mm long, inner/outer radius ratio ≈ 0.73 |
-| Blades | 24 curved blades, chord ≈ 10.8 mm, 1 mm thick, 6 bays separated by support rings |
+| Impeller | 1.75 in outer diameter, 8.88 in long, inner-to-outer radius ratio ≈ 0.73 |
+| Blades | 24 curved blades, chord ≈ 0.43 in, 0.04 in thick, 6 bays separated by support rings |
 | Housing | 12 in long, rounded-triangular cross-section about 4.5 × 3.9 in |
-| Inner casing | Half-cylinder, Ø 3 in, 9 in long. It forms the rear wall that guides flow around the rotor |
-| Inlet | 60 rear slots, each 14 × 3.6 mm, for about **2,980 mm²** of open area |
-| Outlet | Grille 10 × 2.25 × 0.6 in, 6 slats and 3 ribs, for about **10,200 mm²** of open area |
+| Inner casing | Half-cylinder, 3 in diameter, 9 in long; forms the rear wall that guides flow around the rotor |
+| Inlet | 60 rear slots, each 0.55 × 0.14 in, about **4.6 in²** of open area |
+| Outlet | Grille 10 × 2.25 × 0.6 in with 6 slats and 3 ribs, about **15.8 in²** of open area |
 | Motor | SUFAN SUBL3725SH brushless DC motor, rated 12 V, 0.12 A (1.44 W) |
-<div class="mb-4"></div>
+{: .table .table-striped .table-bordered}
+
+<br>
+
 **Parametric Flow Model (MATLAB):** I developed a MATLAB model of the flow through the cross-section of the fan  using geometrical input parameters, and used it in the video explaining the fluid mechanics of the fan.  This model was presented on a projector. 
 
 **On-Camera Presentation:** I presented my section of the vidoe on camera and explained yhr fluid mechais behind the fan. I talked about he control volume and conservation of mass acroso the fan, the flow path through both passes of the blade row , how the housing tongue pins the eccentric vortex in place, how loss occurs, the deceleration in the widening passage, and the flow separtion near the grilles.
