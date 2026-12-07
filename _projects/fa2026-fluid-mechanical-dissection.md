@@ -61,8 +61,8 @@ I presented the CAD model in the video and walked through the components of the 
 | Blades | 24 curved blades, chord ≈ 0.43 in, 0.04 in thick, 6 bays separated by support rings |
 | Housing | 12 in long, rounded-triangular cross-section about 4.5 × 3.9 in |
 | Inner casing | Half-cylinder, 3 in diameter, 9 in long; forms the rear wall that guides flow around the rotor |
-| Inlet | 60 rear slots, each 0.55 × 0.14 in, about **4.6 in²** of open area |
-| Outlet | Grille 10 × 2.25 × 0.6 in with 6 slats and 3 ribs, about **15.8 in²** of open area |
+| Inlet | 60 rear slots, each 0.55 × 0.14 in, about 4.6 in² of open area |
+| Outlet | Grille 10 × 2.25 × 0.6 in with 6 slats and 3 ribs, about 15.8 in² of open area |
 | Motor | SUFAN SUBL3725SH brushless DC motor, rated 12 V, 0.12 A (1.44 W) |
 {: .table .table-striped .table-bordered}
 
