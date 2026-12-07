@@ -8,11 +8,13 @@ imagealt: "Exploded CAD model of the cross-flow tower fan"
 
 **Course:** MAE 3230 Introduction to Fluid Mechanics, Cornell University (Fall 2026)<br>
 **Team:** Josie Chong( jc3663), Labhya Mehta (lm946), Lisa Isuka (lai23), Olivia Mei (ojm25) <br>
-**My role:** hands-on disassembly (with the team), CAD reconstruction of the fan in Autodesk Fusion, the CAD and flow-path sections of the video, and the control-volume and streamline explanation<br>
-**Tools:** Autodesk Fusion, hand measurements of the disassembled parts, whiteboard<br>
-**Deliverables:** a 5-minute fluid-mechanical dissection video (below) and a teardown video
-
+**My role:** Hands-on disassembly (with the team), CAD reconstruction of the fan in Autodesk Fusion, the CAD and Flow-Path Sections of the Video, and the Control Volume and Streamline Explanation<br>
+**Tools:**#1 Phillips Screwdriver, Nose Pliers, Cut Resistant Gloves, Autodesk Fusion <br>
 ---
+
+## Project Overview
+
+For the Fluid Mechanical Dissection, our group disassembled a portable tower fan to investigate how a cross-flow impeller moves air and how the surrounding housing influences the internal flow field. Unlike an axial fan, in which the flow is aligned with the axis of rotation, a cross-flow fan takes in air across the full span of the cylindrical rotor and passes it through a series of blades, then discharges an approximately two-dimensional jet of air normal to the axis of the rotor. We documented the fan through a hands-on teardown and a CAD model of its parts, studied how air flows through it, and explained how it works in a teardown and five-minute technical video. 
 
 ## The Fluid-Mechanical Dissection video
 
@@ -26,45 +28,31 @@ imagealt: "Exploded CAD model of the cross-flow tower fan"
   <iframe src="https://www.youtube.com/embed/fBF0usqdl60" title="Teardown: cross-flow tower fan" allowfullscreen></iframe>
 </div>
 
-The assignment was to take apart a real fluid-mechanical device and explain, to an audience of fluid mechanicians, how it works using the governing equations, the modeling assumptions and quantitative arguments for why it is designed the way it is. Everything had to fit in 5 minutes, and every claim had to be defensible under questioning.
-
 ---
 
-## What I did, and what the team did
+## Division of Work
 
-The project did not assign fixed roles, so this is a plain account of who did what.
+The final script for the video was written collaboratively by all four team members. Beyond that, each member was responsible for the tasks described later in this page.
 
-**What I did myself:**
+## Collaborative Work
 
-- **Built the CAD model.** I modeled all five main parts in Autodesk Fusion from our measurements and photos: the cross-flow impeller, the rounded-triangular housing, the front housing, the half-cylinder inner casing and the louvered outlet grille. I then assembled them. The impeller has its real 24-blade pattern, its 6 bays separated by support rings, and the hub and shaft. The housing has the 60 inlet slots, and the grille has its 6 slats and 3 ribs.
-- **Made the CAD walkthrough** that opens the analysis: assembly, exploded view, impeller and blade section, inlet slots, cutaway, and a 2-D cross-section. I also narrated it.
-- **Drew and presented the flow explanation on the whiteboard.** This covered the control volume around the fan, the time-averaged streamlines through the rotor, the eccentric vortex next to the tongue, the diffuser-like outlet and the separated wakes behind the grille bars.
-- **Pulled numbers from the CAD for the analysis.** I took the impeller diameter, length, blade chord and the inlet and outlet open areas from the model and used them in the calculations.
+**Disassembled (with Olivia):** Olivia and I removed the cross flow impeller from the housing, separated the brushess DC motor from the impeller, removed the electronics (control board and wiring), and unclipped the grille from the fron thousign. We then bagged and labeled all the screws and components we disassembled.
 
-**What I did with teammates:**
+## Individual Contributions
 
-- **Disassembled the fan** together with Josie, Olivia and Lisa: opening the housing, separating the front housing and grille, and removing the impeller and inner casing. In the teardown video, Olivia and I take out the impeller. [CONFIRM: add any specific steps you did yourself, e.g. removing the motor or the control board, or bagging and labeling parts]
-- Reviewed and corrected the group script. For example, we fixed the device type (a tower fan, not an air conditioner), corrected which opening is the inlet and which is the outlet, and tightened vague explanations into ones tied to equations.
+**CAD Reconstruction (Autodesk Fusion):** Using measurements and photographs of the disassembled parts, I modeled the fan as a five-part assembly.
 
-**What my teammates did** (not my work):
+- **Cross Flow Impeller:** A drum 1.75 in outer diameter and 9 in length carrying 24 curved blades (chord = 0.43 in), divided into six bays by five support rings, along with an end hub and a steel shaft.
+- **Rear Housing:** A 12 in body with a rounded triangular cross section and 60 inlet slots, each 0.55 x 0.14 in
+- **Front Housing:** A frame that forms the outlet opening and holds the grille
+- **Inner Casing:** A half cylinder, 3 in in diameter and 9 in long, that surrounds the impeller and forms the rear wall of the flow passage
+- **Outlet Grille:** A 10 x 2.25 x 0.6 in grille with six horizontal slats and three vertical ribs
 
-- [CONFIRM: who wrote the first draft of the analysis script, e.g. Josie / Olivia / Lisa]
-- [CONFIRM: who presented the Reynolds-number, Euler-equation, power and affinity-law sections]
-- [CONFIRM: who edited the final FMD video and who edited the teardown video]
-- [CONFIRM: who made the slides]
+I presented the CAD model in the video, walked through the components of the assembled fan, an exploded view, the impeller, the inlet slots, and the mid-length cross section.
 
----
-
-## The device
-
-<div class="row g-3 mb-3">
-  <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-assembly.jpg' | relative_url }}" class="img-fluid rounded" alt="Assembled CAD model"></div>
-  <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-cutaway.jpg' | relative_url }}" class="img-fluid rounded" alt="Cutaway showing the impeller inside the housing"></div>
-</div>
-
-The device is a battery-powered portable tower fan built around a **cross-flow (tangential) impeller**. An axial fan pushes air along its shaft. A cross-flow fan draws air in across the full length of the rotor and pushes it out the other side as a wide, flat jet. That's why tower fans and air-conditioner indoor units use them.
-
-**Key geometry (measured, then taken from my CAD model):**
+<video class="w-100 rounded mb-2" controls muted playsinline preload="metadata">
+  <source src="{{ '/assets/videos/fmd-cad-intro.mp4' | relative_url }}" type="video/mp4">
+</video>
 
 | Part | Value |
 |---|---|
@@ -76,70 +64,63 @@ The device is a battery-powered portable tower fan built around a **cross-flow (
 | Outlet | Grille 10 × 2.25 × 0.6 in, 6 slats and 3 ribs, for about **10,200 mm²** of open area |
 | Motor | SUFAN SUBL3725SH brushless DC motor, rated 12 V, 0.12 A (1.44 W) |
 
-<video class="w-100 rounded mb-2" controls muted playsinline preload="metadata">
-  <source src="{{ '/assets/videos/fmd-cad-intro.mp4' | relative_url }}" type="video/mp4">
-</video>
-*My CAD walkthrough: assembly, exploded view, impeller and blade section, inlet slots, cutaway and mid-length cross-section.*
+**Parametric Flow Model (MATLAB):** I developed a MATLAB model of the flow through the cross-section of the fan  using geometrical input parameters, and used it in the video explaining the fluid mechanics of the fan.  This model was presented on a projector. 
+
+**On-Camera Presentation:** I presented my section of the vidoe on camera and explained yhr fluid mechais behind the fan. I talked about he control volume and conservation of mass acroso the fan, the flow path through both passes of the blade row , how the housing tongue pins the eccentric vortex in place, how loss occurs, the deceleration in the widening passage, and the flow separtion near the grilles.
+
+## Contributions of Other Team Members
+
+- **Josie:** Opened the housing at the start of the teardown, removed the exterior screws, separated the front and rear housings, and edited the teardown and FMD videos
+- **Olivia:** Disassembled the fan with me, carried out the calculations for the analysis and produced the graphs used in the videos
+- **Lisa:** Wrote the first draft of the analysis script, which the team then developed into the final script together
 
 ---
 
-## How it works: the fluid mechanics
-
-### 1. Flow path and the eccentric vortex
+## System Description
 
 <div class="row g-3 mb-3">
-  <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-whiteboard.jpg' | relative_url }}" class="img-fluid rounded" alt="Whiteboard control volume and streamline diagram"></div>
-  <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-section.jpg' | relative_url }}" class="img-fluid rounded" alt="CAD cross-section at mid-length"></div>
+  <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-assembly.jpg' | relative_url }}" class="img-fluid rounded" alt="Assembled CAD model"></div>
+  <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-cutaway.jpg' | relative_url }}" class="img-fluid rounded" alt="Cutaway view of the impeller inside the housing"></div>
 </div>
 
-The air takes this path:
+The fan is a battery-powered unit driven by a SUFAN SUBL3725SH brushless DC motor (rated 12 V, 0.12 A). Air drawn through slots in the rear housing passes through the cross-flow impeller, which sits inside the half cylinder inner casing, and exits through the grille in the front housing. The fan produces a tall and narrow sheet of air from a compact body because the impeller extends almost the full length of the housing.
 
-1. It enters through the rear slots and crosses the blade row **inward**.
-2. It crosses the impeller interior.
-3. It crosses the blade row a **second time** on the way out.
-
-A cross-flow rotor is a symmetric drum, so nothing in the blades themselves decides where air enters or leaves. The housing decides that:
-
-- The spinning blades drag the air inside the drum into one concentrated **eccentric vortex**.
-- The tongue, which sits only a small gap from the rotor, pins that vortex in place.
-- The main flow passes as a fast jet on the side where the vortex swirl adds to it.
-- Air on the other side recirculates through the blades. That recirculation is a loss, and it is one reason cross-flow fans are less efficient than other fan types.
-
-Past the tongue's stagnation point, the outlet widens like a diffuser. No blades do work there, so Bernoulli applies along a streamline: the air slows down and static pressure rises. Finally, the air speeds up through the grille gaps and separates behind each bar.
-
-### 2. Models and conservation of mass
-
-Our model treats air as a continuum, Newtonian and incompressible. The incompressible assumption holds because the tip Mach number is at most 0.02, so density changes are under 0.1%. We also treat the flow as statistically steady and nearly two-dimensional along the span.
-
-For a control volume around the whole fan:
-
-> ∫<sub>CS</sub> ρ(**V**·**n**) dA = 0  →  A<sub>in</sub>V<sub>in</sub> = A<sub>out</sub>V<sub>out</sub> = Q
-
-From the CAD open areas, A<sub>out</sub>/A<sub>in</sub> ≈ 10,200 / 2,980 ≈ 3.4. So the average air speed through the inlet slots is about **3.4 times** the average speed through the grille. **The inlet slots, not the grille, are the main flow restriction.**
-
-The flow is two-dimensional, so Q = φ·U<sub>tip</sub>·D·L. Flow rate therefore scales with impeller length at a fixed tip speed. That is why the rotor is long and slim: it moves more air without spinning faster, which would add noise and losses.
-
-### 3. Reynolds number: two length scales
-
-We couldn't measure the operating speed after disassembly, so we ran the analysis over 500–3,000 RPM. That range is consistent with commercial cross-flow fans of the same diameter.
-
-- **Blade tip speed:** U<sub>tip</sub> = πDN/60 ≈ 0.00233·N m/s, which gives 1.2–7.0 m/s.
-- **Impeller scale:** Re<sub>D</sub> = ρU<sub>tip</sub>D/μ ≈ 6.9·N, which gives **3.4×10³ to 2.1×10⁴**. Inertia dominates at this scale, so pressure scales as ρU<sub>tip</sub>².
-- **Blade scale:** Re<sub>c</sub> = Re<sub>D</sub>(c/D) ≈ 0.24·Re<sub>D</sub>, which gives **840 to 5,000**. At these values the blade boundary layers are laminar and separate easily. That explains part of the low efficiency, and it means performance would drop further if the fan were made smaller or run slower.
-
-### 4. Energy transfer, power and losses
-
-- **Euler turbomachinery equation, applied to both blade passes:** w<sub>total</sub> = (U<sub>i</sub>V<sub>θ,I,exit</sub> − U<sub>o</sub>V<sub>θ,I,entry</sub>) + (U<sub>o</sub>V<sub>θ,II,exit</sub> − U<sub>i</sub>V<sub>θ,II,entry</sub>). The ideal total-pressure rise is Δp<sub>t</sub> = ρ·w<sub>total</sub>.
-- **Motor input:** P<sub>elec</sub> = VI = 12 × 0.12 = 1.44 W (rated). The useful air power is P<sub>fluid</sub> = QΔp<sub>t</sub>, so QΔp<sub>t</sub> < 1.44 W.
-- **Grille and housing losses:** Δp<sub>L</sub> = KρV²/2. If the flow is modeled as contracting into the gaps between bars and then expanding suddenly (a Borda–Carnot loss), K ≈ (1/σ − 1)², where σ is the grille's open-area fraction. A grille that is 40% open has roughly 36 times the loss coefficient of one that is 80% open. This is the safety-versus-performance trade-off in the grille design.
-- **Fan affinity laws** (constant geometry, Re-independent coefficients): Q ∝ N, Δp ∝ N², P ∝ N³. A 20% speed increase gives 20% more flow and 44% more pressure, but costs about 73% more shaft power.
+<video class="w-100 rounded mb-2" controls muted playsinline preload="metadata"> <source src="{{ '/assets/videos/fmd-cad-intro.mp4' | relative_url }}" type="video/mp4"> </video> <p class="text-muted"><em>CAD walkthrough: assembly, exploded view, impeller and blade section, inlet slots, cutaway and mid-length cross-section.</em></p> <div class="row g-3 mb-3"> <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-impeller.jpg' | relative_url }}" class="img-fluid rounded" alt="CAD model of the cross-flow impeller"></div> <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-section.jpg' | relative_url }}" class="img-fluid rounded" alt="CAD cross-section at mid-length"></div> </div>
 
 ---
 
-## What I learned
+**Flow Path and Internal Flow Structure:**
 
-- **Turning real hardware into a usable engineering model.** Measuring a part by hand, modeling it in CAD, and then using the CAD geometry as the source of numbers for the analysis (open areas, blade chord, radius ratio) instead of rough estimates.
-- **Choosing the right Reynolds number.** The "obvious" impeller-scale Reynolds number (~10⁴) and the blade-scale one (~10³) lead to different conclusions about viscous effects. Picking the length scale that matches the physics you're asking about matters.
-- **How cross-flow fans actually work.** The rotor alone doesn't decide where air goes; the housing and the vortex it traps do. This changed how I think about where performance comes from: tongue clearance and rear-wall shape matter as much as the blades.
-- **Defensible technical communication.** Every statement in the video had to tie to an equation or a measurement. Cutting a long draft to 5 minutes forced us to decide which explanations actually carry the engineering argument.
-- **Working on a team with clear ownership.** I owned the CAD and the flow-path explanation and coordinated with teammates who owned the other analysis sections so that the video read as one argument.
+<!-- ADD a screenshot of your MATLAB flow model here, saved as assets/images/fmd/fmd-matlab-model.png --> <img src="{{ '/assets/images/fmd/fmd-matlab-model.png' | relative_url }}" class="img-fluid rounded mb-2" alt="MATLAB flow model of the fan cross-section"> <p class="text-muted"><em>Parametric MATLAB model of the flow through the fan's cross-section.</em></p>
+
+The impeller is rotationally symmetric so the blades alone do not determine where the air entrs or leaves. The housinf decides where air enters of leaves. As the imepller spins, the air is driven inside the drum into a sigle concentrated eccentric vortex. This vortex is held in place by the tongue, which sits close to the rotor. The main flow crosses the rotor as a fast jet on the side of the vortex where tge vortex swirl reinforces it. Air on the opposite side recirculates through the blaes, which counts a s a loss. This recirculation absorbs energy without contributing to the delivered flow, and is why cross flow fans are generally less efficient than axial or centrifugal fans. Downstream of the rotor, the passage widens and acts as a diffuser. In this region, Bernoulli applies because no work is being done on the fluid. The flow decelerates and the static pressure rises before the air is discharged through the grille, where it accelerates through the gaps and separates behind each slat.
+
+---
+
+## Fluid-Mechanical Analysis
+
+The analysis below was presented in the video. The calculations and graphs were produced by Olivia, and the script was developed by the team.
+
+**Modeling assumptions.** Air is treated as a continuum, Newtonian and incompressible fluid (the blade-tip Mach number is far below 0.3), in statistically steady flow at constant rotational speed. The inlet and outlet are analyzed with a quasi-one-dimensional model based on average velocities.
+
+**Conservation of mass.** For a control volume enclosing the fan, steady incompressible flow gives
+
+> A<sub>in</sub>V<sub>in</sub> = A<sub>out</sub>V<sub>out</sub> = Q
+
+so the ratio of the effective inlet and outlet areas, after accounting for grille blockage, sets the ratio of the average inlet and outlet velocities.
+
+**Reynolds number.** Because the operating speed could not be measured after disassembly, the Reynolds number was evaluated parametrically across a range of rotational speeds, using the blade-tip speed U<sub>tip</sub> = πDN/60 and the impeller diameter D as the characteristic scales:
+
+> Re<sub>D</sub> = ρU<sub>tip</sub>D/μ = ρπD²N/(60μ)
+
+**Energy transfer.** The work done on the air follows from conservation of angular momentum through the Euler turbomachinery equation, applied to both passes through the blade row:
+
+> w = U<sub>2</sub>V<sub>θ2</sub> − U<sub>1</sub>V<sub>θ1</sub>,  w<sub>total</sub> = w<sub>first pass</sub> + w<sub>second pass</sub>
+
+**Power and losses.** The motor's rated input is P = VI = 12 V × 0.12 A = 1.44 W. The useful power delivered to the air is P<sub>fluid</sub> = QΔp<sub>t</sub>, and losses at the grilles and housing are modeled as Δp<sub>L</sub> = KρV²/2, which illustrates the trade-off between finger protection and flow resistance in grille design.
+
+**Fan affinity laws.** For geometrically similar operation, Q ∝ N, Δp ∝ N² and P ∝ N³. A 20% increase in speed therefore raises flow rate by 20% and pressure rise by 44%, but requires about 73% more shaft power.
+
+---
+## Reflection
+## Conclusion
