@@ -2,7 +2,7 @@
 layout: project
 title: "Fluid-Mechanical Dissection"
 subtitle: "How a cross-flow tower fan moves air: teardown, CAD reconstruction and fluid-mechanics analysis"
-image: /assets/images/fmd/fmd-cad-exploded.jpg
+image: /assets/images/exploded_cad.png
 imagealt: "Exploded CAD model of the cross-flow tower fan"
 ---
 
