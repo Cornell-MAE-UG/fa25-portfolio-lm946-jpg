@@ -138,7 +138,4 @@ so the ratio of the effective inlet and outlet areas, after accounting for grill
 
 ---
 ## Reflection
-
----
-
 ## Conclusion
