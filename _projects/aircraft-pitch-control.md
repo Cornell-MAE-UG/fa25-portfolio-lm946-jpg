@@ -26,9 +26,9 @@ image: /assets/images/apc.png
 
 ## 1. The System
 
-Pitch control keeps an aircraft's nose where the pilot or autopilot wants it. Deflecting the **elevator** on the horizontal tail changes the pitching moment about the center of gravity (CG); the aircraft rotates, and its angle of attack, speed, and flight path follow.
+Pitch control keeps an aircraft's nose where the pilot or autopilot wants it. Deflecting the elevator on the horizontal tail changes the pitching moment about the center of gravity (CG); the aircraft rotates, and its angle of attack, speed, and flight path follow.
 
-We chose the **North American Navion**, a four-seat general-aviation airplane from the late 1940s, because it is one of the best-documented aircraft in flight dynamics. It flew as a research aircraft, its stability derivatives were measured in flight tests [2], and a complete data set appears in Nelson's textbook [1]. Every number in the model has a published source, so the results can be checked.
+We chose the North American Navion, a four-seat general-aviation airplane from the late 1940s, because it is one of the best-documented aircraft in flight dynamics. It flew as a research aircraft, its stability derivatives were measured in flight tests [2], and a complete data set appears in Nelson's textbook [1]. Every number in the model has a published source, so the results can be checked.
 
 The team split the work as a chain:
 
@@ -36,7 +36,7 @@ The team split the work as a chain:
 2. **Katelyn:** state-space model with disturbance and sensor-noise inputs, built on my matrices.
 3. **Tim:** sensor and actuator models, a feedback controller, and the closed-loop simulation.
 
-Because the controller is designed on the linear model, the key question in my section was: **how far from trim can the linear model be trusted?**
+Because the controller is designed on the linear model, the key question in my section was: how far from trim can the linear model be trusted?
 
 ---
 
@@ -60,7 +60,7 @@ Lift *L* acts perpendicular to the flight velocity *V*, drag *D* acts opposite *
 
 ### 3.1 Rigid-body equations
 
-Newton's second law in the rotating body frame gives four first-order equations for the state **x** = [u w q θ]ᵀ (forward velocity, vertical velocity, pitch rate, pitch angle):
+Newton's second law in the rotating body frame gives four first-order equations for the state x = [u w q θ]ᵀ (forward velocity, vertical velocity, pitch rate, pitch angle):
 
 - **(1)** m(u̇ + qw) = X − mg sin θ
 - **(2)** m(ẇ − qu) = Z + mg cos θ
@@ -82,7 +82,7 @@ The forces and moment depend on the airspeed V = √(u² + w²), the angle of at
 
 I fitted the drag polar (9) so that it matches both the tabulated trim drag coefficient and its slope CDα.
 
-**One subtlety:** Cm depends on α̇, and α̇ depends on ẇ, so the equations look implicit (an algebraic loop). Because the lift equation has no α̇ term, I solved equation (2) for ẇ first, then computed α̇ = (u ẇ − w u̇)/V², then evaluated equation (3). A vertical gust w<sub>g</sub> (positive up) enters only through the aerodynamics, which see the air-relative velocity w + w<sub>g</sub>.
+Cm depends on α̇, and α̇ depends on ẇ, so the equations look implicit (an algebraic loop). Because the lift equation has no α̇ term, I solved equation (2) for ẇ first, then computed α̇ = (u ẇ − w u̇)/V², then evaluated equation (3). A vertical gust w<sub>g</sub> (positive up) enters only through the aerodynamics, which see the air-relative velocity w + w<sub>g</sub>.
 
 | Parameter | Value | Parameter | Value | Parameter | Value |
 |---|---|---|---|---|---|
@@ -109,8 +109,6 @@ For steady, level flight, u̇ = ẇ = q̇ = 0 with q = 0 and θ = α. I solved t
 - δe₀ = +0.040°
 - T₀ = 336.7 lb
 
-**Sanity check:** carrying 2750 lb at 176 ft/s needs CL = W/(q̄S) = 0.406, almost exactly the tabulated CL0 = 0.41. That is why the trim angles come out so close to zero.
-
 ### 4.2 Linearization
 
 Writing the model as ẋ = f(x, δe, w<sub>g</sub>), the state-space matrices are the Jacobians at trim:
@@ -136,7 +134,7 @@ I computed them with central finite differences, then changed variables from w t
 - A₃ = [−2.021 0.9723 0; −6.954 −2.959 0; 0 1 0]
 - B₃ = [−0.1599; −11.73; 0]
 
-Its eigenvalues are −2.49 ± 2.56i and **0**, because θ is the integral of q. Katelyn derived the same coefficients by hand to four significant figures, which independently checked both derivations.
+Its eigenvalues are −2.49 ± 2.56i and 0, because θ is the integral of q. Katelyn derived the same coefficients by hand to four significant figures, which independently checked both derivations.
 
 ---
 
@@ -147,9 +145,9 @@ Its eigenvalues are −2.49 ± 2.56i and **0**, because θ is the integral of q.
 ![Nonlinear vs linear response to elevator doublets]({{ "/assets/images/pitch-perfect/fig4_doublet_validation.png" | relative_url }})
 *Figure 4: Response to elevator doublets of amplitude a (−a for 1 s, then +a for 1 s). (a, b) Nonlinear vs. linear pitch angle. (c) Peak pitch-angle error of the linear model vs. doublet size.*
 
-- For a **1° doublet**, the models are indistinguishable (0.8% peak error).
-- At **6°**, the short-period spike still matches, but the slower phugoid drifts apart. A larger maneuver changes the speed, and the forces scale with V², which the linear model treats as a straight line.
-- The error grows by about **0.8% per degree** of elevator and reaches **7.8% at 10°**, where α swings by almost 10°.
+- For a 1° doublet, the models are indistinguishable (0.8% peak error).
+- At 6°, the short-period spike still matches, but the slower phugoid drifts apart. A larger maneuver changes the speed, and the forces scale with V², which the linear model treats as a straight line.
+- The error grows by about 0.8% per degree of elevator and reaches 7.8% at 10°, where α swings by almost 10°.
 
 ### 5.2 Steady-state behavior
 
@@ -158,11 +156,11 @@ Its eigenvalues are −2.49 ± 2.56i and **0**, because θ is the integral of q.
 
 For a held step, the final-value theorem gives the linear model's new equilibrium: x<sub>ss</sub> = −A⁻¹ B Δδe. For Δδe = −1°:
 
-- **Angle of attack** rises 1.351° in **both** models, exactly. Zero pitching moment requires Δα = −(Cmδe/Cmα) Δδe at any speed.
-- **Speed:** the linear model predicts a 21.6 ft/s drop; re-trimming the nonlinear model gives 18.4 ft/s. The 18% overestimate is because a 10% speed change is too large to linearize V².
-- **Flight path:** with thrust fixed, the slower airplane has less drag and settles into a slow climb (flight-path angle +0.46° nonlinear, +0.70° linear).
-
-**What this means for pitch control:** in steady state, the elevator sets angle of attack and speed, not pitch angle. Open loop, a held step causes a slow 30-second pitch oscillation, and the reduced model predicts θ ramping at 1.77°/s forever (its pole at zero). The reduced model matches the full model only for about 5 s, which is the time scale the pitch controller works on. This is why pitch needs a **feedback control law**.
+- Angle of attack rises 1.351° in both models, exactly. Zero pitching moment requires Δα = −(Cmδe/Cmα) Δδe at any speed.
+- Speed: the linear model predicts a 21.6 ft/s drop; re-trimming the nonlinear model gives 18.4 ft/s. The 18% overestimate is because a 10% speed change is too large to linearize V².
+- Flight path: with thrust fixed, the slower airplane has less drag and settles into a slow climb (flight-path angle +0.46° nonlinear, +0.70° linear).
+  
+In steady state, the elevator sets angle of attack and speed, not pitch angle. Open loop, a held step causes a slow 30-second pitch oscillation, and the reduced model predicts θ ramping at 1.77°/s forever (its pole at zero). The reduced model matches the full model only for about 5 s, which is the time scale the pitch controller works on. This is why pitch needs a feedback control law.
 
 ### 5.3 Limits
 
@@ -177,30 +175,30 @@ Because CL is linear in α, the model never stalls. Results with α perturbation
 
 Tim designed a pitch controller with integral action and pitch-rate damping on the linear model, then flew it on my nonlinear model as a check:
 
-- **Command following:** a 5° pitch command reaches 90% in 0.45 s with 9.8% overshoot.
-- **Disturbance rejection:** a 10 ft/s upward gust causes only about a 0.4° pitch error.
-- **Steady state:** without the integral term, the nonlinear model holds only 4.14° instead of 5° (a 17% error), because the airplane slows as it climbs. The reduced linear model alone would have missed this.
+- Command following: a 5° pitch command reaches 90% in 0.45 s with 9.8% overshoot.
+- Disturbance rejection: a 10 ft/s upward gust causes only about a 0.4° pitch error.
+- Steady state: without the integral term, the nonlinear model holds only 4.14° instead of 5° (a 17% error), because the airplane slows as it climbs. The reduced linear model alone would have missed this.
 
 ---
 
 ## 7. Reflection
 
-- **Linearize, then check the linearization.** The linear model looked convincing on its own. Comparing it against the nonlinear model showed exactly where it fails: speed changes and large inputs.
-- **Small modeling details matter.** The α̇ term in the pitching moment creates an algebraic loop if handled naively. Ordering the calculation correctly removed it without iterating.
-- **Sanity checks catch errors early.** The near-zero trim angles confirmed the data set was self-consistent. Katelyn's hand derivation matching my numerical Jacobian confirmed both of our models.
-- **A model is a hand-off.** Designing the matrices for my teammates' use (units, state ordering, a reduced model) mattered as much as getting the physics right.
-
+- Linearize, then check the linearization. The linear model looked convincing on its own. Comparing it against the nonlinear model showed exactly where it fails: speed changes and large inputs.
+- Small modeling details matter. The α̇ term in the pitching moment creates an algebraic loop if handled naively. Ordering the calculation correctly removed it without iterating.
+  
 ---
 
 ## Appendix A: Files
 
-- [`navion_pitch_model.m`]({{ "/assets/files/pitch-perfect/navion_pitch_model.m" | relative_url }}): nonlinear model, trim, linearization, eigenvalues, and Figs. 4–5. Runs in base MATLAB, no toolboxes needed.
-- [`navion_fbd.m`]({{ "/assets/files/pitch-perfect/navion_fbd.m" | relative_url }}): draws the free-body diagram (Fig. 1).
-- [`pitch_control_sim.m`]({{ "/assets/files/pitch-perfect/pitch_control_sim.m" | relative_url }}): the team's closed-loop simulation (Fig. 6), which uses my nonlinear model as a check.
+{% assign report_pdf = "/assets/files/pitch-perfect/Pitch_Perfect_Final_Report.pdf" | relative_url %} <object data="{{ report_pdf }}#view=FitH" type="application/pdf" width="100%" height="900px" style="border: 1px solid #ccc;">
+
+<iframe src="{{ report_pdf }}#view=FitH" width="100%" height="900px" style="border: none;" title="Pitch Perfect final report"> <p>Your browser can't show the PDF here. <a href="{{ report_pdf }}">Open the final report (PDF)</a>.</p> </iframe> </object>
+
+If the report doesn't appear above (some phone browsers don't show embedded PDFs), [open the PDF directly]({{ report_pdf }}).
 
 ## Appendix B: Tools
 
-MATLAB (scripts verified to run in GNU Octave as well). Generative AI (Claude) was used, as permitted for this project, to help draft text and code; all equations, numbers, and figures were checked by running the scripts.
+MATLAB (scripts verified to run in GNU Octave as well). Generative AI (Claude) was used, as permitted for this project, to help draft code; all equations, numbers, and figures were checked by running the scripts.
 
 ## References
 
