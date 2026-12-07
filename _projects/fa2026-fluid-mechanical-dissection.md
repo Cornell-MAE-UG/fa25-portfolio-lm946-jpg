@@ -9,8 +9,7 @@ imagealt: "Exploded CAD model of the cross-flow tower fan"
 **Course:** MAE 3230 Introduction to Fluid Mechanics, Cornell University (Fall 2026)<br>
 **Team:** Josie Chong( jc3663), Labhya Mehta (lm946), Lisa Isuka (lai23), Olivia Mei (ojm25) <br>
 **My role:** Hands-on disassembly (with the team), CAD reconstruction of the fan in Autodesk Fusion, the CAD and Flow-Path Sections of the Video, and the Control Volume and Streamline Explanation<br>
-**Tools:**#1 Phillips Screwdriver, Nose Pliers, Cut Resistant Gloves, Autodesk Fusion <br>
----
+**Tools:** #1 Phillips Screwdriver, Nose Pliers, Cut Resistant Gloves, Autodesk Fusion <br>
 
 ## Project Overview
 
