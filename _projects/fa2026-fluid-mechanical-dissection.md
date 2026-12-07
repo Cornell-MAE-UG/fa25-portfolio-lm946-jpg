@@ -15,11 +15,15 @@ imagealt: "Exploded CAD model of the cross-flow tower fan"
 
 For the Fluid Mechanical Dissection, our group disassembled a portable tower fan to investigate how a cross-flow impeller moves air and how the surrounding housing influences the internal flow field. Unlike an axial fan, in which the flow is aligned with the axis of rotation, a cross-flow fan takes in air across the full span of the cylindrical rotor and passes it through a series of blades, then discharges an approximately two-dimensional jet of air normal to the axis of the rotor. We documented the fan through a hands-on teardown and a CAD model of its parts, studied how air flows through it, and explained how it works in a teardown and five-minute technical video. 
 
+---
+
 ## The Fluid-Mechanical Dissection video
 
 <div class="ratio ratio-16x9 mb-3">
   <iframe src="https://www.youtube.com/embed/FUiYrONr2lo" title="Fluid-Mechanical Dissection: cross-flow tower fan" allowfullscreen></iframe>
 </div>
+
+---
 
 ### Teardown video
 
@@ -33,9 +37,13 @@ For the Fluid Mechanical Dissection, our group disassembled a portable tower fan
 
 The final script for the video was written collaboratively by all four team members. Beyond that, each member was responsible for the tasks described later in this page.
 
+---
+
 ## Collaborative Work
 
 **Disassembled (with Olivia):** Olivia and I removed the cross flow impeller from the housing, separated the brushess DC motor from the impeller, removed the electronics (control board and wiring), and unclipped the grille from the fron thousign. We then bagged and labeled all the screws and components we disassembled.
+
+---
 
 ## Individual Contributions
 
