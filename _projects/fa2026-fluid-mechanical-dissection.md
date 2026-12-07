@@ -139,6 +139,14 @@ so the ratio of the effective inlet and outlet areas, after accounting for grill
 ---
 ## Reflection
 
+Before this project, my understanding of cross-flow fans was mainly based on textbook diagrams and theoretical explanations. Having the opportunity to take one apart, examine its components and recreate it in CAD gave me a much better understanding of how the fan is designed and operates. One of the more challenging aspects was measuring the impeller accurately. With 24 thin, curved blades, capturing every detail was difficult, so I had to focus on the dimensions most relevant to the fan's performance, such as the outer diameter, blade chord and number of bays.
+
+I found the role of the housing in controlling airflow very interesting. I initially assumed that the impeller was responsible for most of the fan's operation, but I came to understand how important the inner casing and tongue are in determining the position of the vortex and, consequently, the direction of airflow through the fan. Developing the MATLAB model helped me understand this relationship further, as I had to describe the fan's geometry using a number of parameters like inlet and outlet areas and velocities. This made it easier to see how relatively small changes in the housing geometry could influence the overall flow pattern.
+
+Another challenge was communicating the engineering behind the fan within a five-minute presentation. Our initial script was considerably too long, so we had to work together to decide which information was essential to explaining our analysis. Working alongside Josie, Olivia and Lisa also gave me experience in dividing technical tasks between team members while ensuring that the individual sections came together as one clear explanation. Overall, the project helped me develop my practical CAD and modelling skills while giving me a better understanding of the relationship between fan geometry and aerodynamic performance.
+
 ---
 
 ## Conclusion
+
+This project combined hands-on reverse engineering, CAD modeling and fluid-mechanical analysis to explain how a compact cross-flow fan produces a directed sheet of air. My contributions were the disassembly of the impeller, motor, electronics and grille with Olivia, the five-part Fusion reconstruction of the fan, and the MATLAB flow model used to explain the flow path in the video. Together with my teammates' calculations, graphs, script and editing, the final video shows how the impeller, the housing and the flow they create work together, and what that design costs in efficiency.
