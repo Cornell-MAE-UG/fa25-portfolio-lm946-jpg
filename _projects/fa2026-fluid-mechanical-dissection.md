@@ -76,6 +76,8 @@ I presented the CAD model in the video, walked through the components of the ass
 
 **On-Camera Presentation:** I presented my section of the vidoe on camera and explained yhr fluid mechais behind the fan. I talked about he control volume and conservation of mass acroso the fan, the flow path through both passes of the blade row , how the housing tongue pins the eccentric vortex in place, how loss occurs, the deceleration in the widening passage, and the flow separtion near the grilles.
 
+---
+
 ## Contributions of Other Team Members
 
 - **Josie:** Opened the housing at the start of the teardown, removed the exterior screws, separated the front and rear housings, and edited the teardown and FMD videos
