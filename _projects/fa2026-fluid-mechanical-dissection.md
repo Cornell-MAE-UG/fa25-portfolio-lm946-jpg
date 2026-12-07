@@ -7,7 +7,7 @@ imagealt: "Exploded CAD model of the cross-flow tower fan"
 ---
 
 **Course:** MAE 3230 Introduction to Fluid Mechanics, Cornell University (Fall 2026)<br>
-**Team:** Josie Chong( jc3663), Labhya Mehta (lm946), Olivia Mei (ojm25), Lisa Isuka (lai23) <br>
+**Team:** Josie Chong( jc3663), Labhya Mehta (lm946), Lisa Isuka (lai23), Olivia Mei (ojm25) <br>
 **My role:** hands-on disassembly (with the team), CAD reconstruction of the fan in Autodesk Fusion, the CAD and flow-path sections of the video, and the control-volume and streamline explanation<br>
 **Tools:** Autodesk Fusion, hand measurements of the disassembled parts, whiteboard<br>
 **Deliverables:** a 5-minute fluid-mechanical dissection video (below) and a teardown video
@@ -17,13 +17,13 @@ imagealt: "Exploded CAD model of the cross-flow tower fan"
 ## The Fluid-Mechanical Dissection video
 
 <div class="ratio ratio-16x9 mb-3">
-  <iframe src="https://www.youtube.com/embed/FMD_VIDEO_ID" title="Fluid-Mechanical Dissection: cross-flow tower fan" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/FUiYrONr2lo" title="Fluid-Mechanical Dissection: cross-flow tower fan" allowfullscreen></iframe>
 </div>
 
 ### Teardown video
 
 <div class="ratio ratio-16x9 mb-3">
-  <iframe src="https://www.youtube.com/embed/TEARDOWN_VIDEO_ID" title="Teardown: cross-flow tower fan" allowfullscreen></iframe>
+  <iframe src="https://www.youtube.com/embed/fBF0usqdl60" title="Teardown: cross-flow tower fan" allowfullscreen></iframe>
 </div>
 
 The assignment was to take apart a real fluid-mechanical device and explain, to an audience of fluid mechanicians, how it works using the governing equations, the modeling assumptions and quantitative arguments for why it is designed the way it is. Everything had to fit in 5 minutes, and every claim had to be defensible under questioning.
