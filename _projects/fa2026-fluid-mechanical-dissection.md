@@ -68,12 +68,12 @@ I presented the CAD model in the video and walked through the components of the 
 
 **Parametric Flow Model (MATLAB):** I developed a MATLAB model of the flow through the cross-section of the fan using geometrical input parameters, and used it in the video to explain the fluid mechanics of the fan. This model was presented on a projector.
 
-<img src="{{ '/assets/images/fmd/fmd-matlab-model.png' | relative_url }}" class="img-fluid rounded mb-1" alt="MATLAB flow model of the fan cross-section">
+<img src="{{ '/assets/fmd-matlab-model.png' | relative_url }}" class="img-fluid rounded mb-1" alt="MATLAB flow model of the fan cross-section">
 <p class="text-muted"><em>Parametric MATLAB model of the flow through the fan's cross-section.</em></p>
 
 **On-Camera Presentation:** I presented my section of the video on camera and explained the fluid mechanics behind the fan. I talked about the control volume and conservation of mass across the fan, the flow path through both passes of the blade row, how the housing tongue pins the eccentric vortex in place, how loss occurs, the deceleration in the widening passage, and the flow separation near the grilles.
 
-<img src="{{ '/assets/images/fmd/fmd-presenting.jpg' | relative_url }}" class="img-fluid rounded mb-1" alt="Presenting the fluid mechanics of the fan in the video">
+<img src="{{ '/assets/fmd-presenting.jpg' | relative_url }}" class="img-fluid rounded mb-1" alt="Presenting the fluid mechanics of the fan in the video">
 <p class="text-muted"><em>Presenting the flow physics section of the video.</em></p>
 
 ---
