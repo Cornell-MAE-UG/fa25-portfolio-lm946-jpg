@@ -6,24 +6,49 @@ image: /assets/images/exploded_cad.png
 imagealt: "Exploded CAD model of the cross-flow tower fan"
 ---
 
+<style>
+  /* Page-specific layout for this project page only */
+  .project-image { float: none; display: block; width: 100%; max-width: 100%; margin: 0 0 2rem 0; }
+  .fmd-meta { font-size: 0.95rem; line-height: 1.75; padding: 0.9rem 0; margin-bottom: 2rem;
+              border-top: 1px solid #d9dbe1; border-bottom: 1px solid #d9dbe1; }
+  .fmd-meta p { margin: 0; }
+  .fmd h2 { font-size: 1.45rem; margin-top: 2.75rem; margin-bottom: 0.9rem; }
+  .fmd h3 { font-size: 1.15rem; margin-top: 2rem; margin-bottom: 0.7rem; }
+  .fmd hr { margin: 2.75rem 0 0; opacity: 0.15; }
+  .fmd p, .fmd li { text-align: left; }
+  .fmd ul { padding-left: 1.2rem; }
+  .fmd li { margin-bottom: 0.35rem; }
+  .fmd figure { margin: 1.25rem 0 1.75rem; }
+  .fmd figure img, .fmd figure video { display: block; width: 100%; border-radius: 6px; }
+  .fmd figcaption { font-size: 0.85rem; color: #6c757d; margin-top: 0.45rem; }
+  .fmd .ratio { margin-bottom: 0.5rem; }
+  .fmd table { font-size: 0.9rem; margin: 1.25rem 0 1.75rem; }
+  .fmd table td:first-child { white-space: nowrap; }
+  .fmd blockquote { margin: 0.75rem 0 1rem; padding: 0.5rem 0.9rem; border-left: 3px solid #3a3f58;
+                    background: #eef0f4; font-family: Georgia, serif; }
+  .fmd blockquote p { margin: 0; }
+</style>
+
+<div class="fmd" markdown="1">
+
+<div class="fmd-meta" markdown="1">
+
 **Course:** MAE 3230 Introduction to Fluid Mechanics, Cornell University (Fall 2026)<br>
 **Team:** Josie Chong (jc3663), Labhya Mehta (lm946), Lisa Isuka (lai23), Olivia Mei (ojm25) <br>
 **My role:** Hands-on disassembly (with the team), CAD reconstruction of the fan in Autodesk Fusion, the CAD and Flow-Path Sections of the Video, and the Control Volume and Streamline Explanation<br>
-**Tools:** #1 Phillips Screwdriver, Nose Pliers, Cut Resistant Gloves, Autodesk Fusion <br>
+**Tools:** #1 Phillips Screwdriver, Nose Pliers, Cut Resistant Gloves, Autodesk Fusion
+
+</div>
 
 ## Project Overview
 
 For the Fluid Mechanical Dissection, our group disassembled a portable tower fan to investigate how a cross-flow impeller moves air and how the surrounding housing influences the internal flow field. Unlike an axial fan, in which the flow is aligned with the axis of rotation, a cross-flow fan takes in air across the full span of the cylindrical rotor and passes it through a series of blades, then discharges an approximately two-dimensional jet of air normal to the axis of the rotor. We documented the fan through a hands-on teardown and a CAD model of its parts, studied how air flows through it, and explained how it works in a teardown and five-minute technical video. 
-
----
 
 ## Teardown video
 
 <div class="ratio ratio-16x9 mb-3">
   <iframe src="https://www.youtube.com/embed/fBF0usqdl60" title="Teardown: cross-flow tower fan" allowfullscreen></iframe>
 </div>
-
----
 
 ## The Fluid Mechanical Dissection video
 
@@ -37,9 +62,7 @@ For the Fluid Mechanical Dissection, our group disassembled a portable tower fan
 
 The final script for the video was written collaboratively by all four team members. Beyond that, each member was responsible for the tasks described below.
 
----
-
-## Individual Contributions
+### Individual Contributions
 
 **CAD Reconstruction (Autodesk Fusion):** Using measurements and photographs of the disassembled parts, I modeled the fan as a five-part assembly.
 
@@ -51,9 +74,11 @@ The final script for the video was written collaboratively by all four team memb
 
 I presented the CAD model in the video and walked through the components of the assembled fan, an exploded view, the impeller, the inlet slots, and the mid-length cross section.
 
-<video class="w-100 rounded mb-2" controls muted playsinline preload="metadata">
+<figure>
+<video controls muted playsinline preload="metadata">
   <source src="{{ '/assets/videos/fmd-cad-intro.mp4' | relative_url }}" type="video/mp4">
 </video>
+</figure>
 
 | Part | Value |
 |---|---|
@@ -68,23 +93,23 @@ I presented the CAD model in the video and walked through the components of the 
 
 **Parametric Flow Model (MATLAB):** I developed a MATLAB model of the flow through the cross-section of the fan using geometrical input parameters, and used it in the video to explain the fluid mechanics of the fan. This model was presented on a projector.
 
-<img src="{{ '/assets/fmd-matlab-model.png' | relative_url }}" class="img-fluid rounded mb-1" alt="MATLAB flow model of the fan cross-section">
-<p class="text-muted"><em>Parametric MATLAB model of the flow through the fan's cross-section.</em></p>
+<figure>
+<img src="{{ '/assets/fmd-matlab-model.png' | relative_url }}" alt="MATLAB flow model of the fan cross-section">
+<figcaption><em>Parametric MATLAB model of the flow through the fan's cross-section.</em></figcaption>
+</figure>
 
 **On-Camera Presentation:** I presented my section of the video on camera and explained the fluid mechanics behind the fan. I talked about the control volume and conservation of mass across the fan, the flow path through both passes of the blade row, how the housing tongue pins the eccentric vortex in place, how loss occurs, the deceleration in the widening passage, and the flow separation near the grilles.
 
-<img src="{{ '/assets/fmd-presenting.jpg' | relative_url }}" class="img-fluid rounded mb-1" alt="Presenting the fluid mechanics of the fan in the video">
-<p class="text-muted"><em>Presenting the flow physics section of the video.</em></p>
+<figure>
+<img src="{{ '/assets/fmd-presenting.jpg' | relative_url }}" alt="Presenting the fluid mechanics of the fan in the video">
+<figcaption><em>Presenting the flow physics section of the video.</em></figcaption>
+</figure>
 
----
-
-## Collaborative Work
+### Collaborative Work
 
 **Disassembled (with Olivia):** Olivia and I removed the cross flow impeller from the housing, separated the brushless DC motor from the impeller, removed the electronics (control board and wiring), and unclipped the grille from the front housing. We then bagged and labeled all the screws and components we disassembled.
 
----
-
-## Contributions of Other Team Members
+### Contributions of Other Team Members
 
 - **Josie:** Opened the housing at the start of the teardown, removed the exterior screws, separated the front and rear housings, and edited the teardown and FMD videos
 - **Olivia:** Disassembled the fan with me, carried out the calculations for the analysis and produced the graphs used in the videos
@@ -94,22 +119,21 @@ I presented the CAD model in the video and walked through the components of the 
 
 ## System Description
 
-<div class="row g-3 mb-3">
+<div class="row g-3 mb-4">
   <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-assembly.jpg' | relative_url }}" class="img-fluid rounded" alt="Assembled CAD model"></div>
   <div class="col-md-6"><img src="{{ '/assets/images/fmd/fmd-cad-cutaway.jpg' | relative_url }}" class="img-fluid rounded" alt="Cutaway view of the impeller inside the housing"></div>
 </div>
 
 The fan is a battery-powered device driven by a SUFAN SUBL3725SH brushless DC motor (rated 12 V, 0.12 A). Air drawn through slots in the rear housing passes through the cross-flow impeller, which sits inside the half cylinder inner casing, and exits through the grille in the front housing. The fan produces a tall and narrow sheet of air from a compact body because the impeller extends almost the full length of the housing.
 
-<video class="w-100 rounded mb-2" controls playsinline preload="metadata">
+<figure>
+<video controls playsinline preload="metadata">
   <source src="{{ '/assets/videos/fmd-cad-explanation.mp4' | relative_url }}" type="video/mp4">
 </video>
-<p class="text-muted"><em>Explaining the CAD model in the Fluid-Mechanical Dissection video.</em></p>
+<figcaption><em>Explaining the CAD model in the Fluid-Mechanical Dissection video.</em></figcaption>
+</figure>
 
----
-
-**Flow Path and Internal Flow Structure:**
-
+## Flow Path and Internal Flow Structure
 
 The impeller is rotationally symmetric, so the blades alone do not determine where the air enters or leaves. The housing decides where air enters or leaves. As the impeller spins, the air inside the drum is driven into a single concentrated eccentric vortex. This vortex is held in place by the tongue, which sits close to the rotor. The main flow crosses the rotor as a fast jet on the side of the vortex where the vortex swirl reinforces it. Air on the opposite side recirculates through the blades, which counts as a loss. This recirculation absorbs energy without contributing to the delivered flow, and is why cross flow fans are generally less efficient than axial or centrifugal fans. Downstream of the rotor, the passage widens and acts as a diffuser. In this region, Bernoulli applies because no work is being done on the fluid. The flow decelerates and the static pressure rises before the air is discharged through the grille, where it accelerates through the gaps and separates behind each slat.
 
@@ -140,6 +164,7 @@ so the ratio of the effective inlet and outlet areas, after accounting for grill
 **Fan affinity laws.** For geometrically similar operation, Q ∝ N, Δp ∝ N² and P ∝ N³. A 20% increase in speed therefore raises flow rate by 20% and pressure rise by 44%, but requires about 73% more shaft power.
 
 ---
+
 ## Reflection
 
 Before this project, my understanding of cross-flow fans was mainly based on textbook diagrams and theoretical explanations. Having the opportunity to take one apart, examine its components and recreate it in CAD gave me a much better understanding of how the fan is designed and operates. One of the more challenging aspects was measuring the impeller accurately. With 24 thin, curved blades, capturing every detail was difficult, so I had to focus on the dimensions most relevant to the fan's performance, such as the outer diameter, blade chord and number of bays.
@@ -153,3 +178,5 @@ Another challenge was communicating the engineering behind the fan within a five
 ## Conclusion
 
 This project combined hands-on reverse engineering, CAD modeling and fluid-mechanical analysis to explain how a compact cross-flow fan produces a directed sheet of air. My contributions were the disassembly of the impeller, motor, electronics and grille with Olivia, the five-part Fusion reconstruction of the fan, and the MATLAB flow model used to explain the flow path in the video. Together with my teammates' calculations, graphs, script and editing, the final video shows how the impeller, the housing and the flow they create work together, and what that design costs in efficiency.
+
+</div>
