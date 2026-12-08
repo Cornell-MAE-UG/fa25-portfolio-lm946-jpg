@@ -7,7 +7,7 @@ image: /assets/images/apc.png
 
 **Project goal:** Find out how a pitch controller keeps an airplane in straight, level flight despite gusts and noisy sensors, using the North American Navion as the example aircraft. This was the MAE 3260 (System Dynamics) final group project, completed with Katelyn and Tim.
 
-**My role:** I built the **nonlinear model of the aircraft**. That meant deriving the pitch-plane equations of motion from a free-body diagram, solving for the trim (equilibrium) condition, linearizing the model into the state-space matrices *A*, *B*, and *E* that my teammates used, and testing where that linear model stops being trustworthy.
+**My role:** I built the nonlinear model of the aircraft. That meant deriving the pitch-plane equations of motion from a free-body diagram, solving for the trim (equilibrium) condition, linearizing the model into the state-space matrices *A*, *B*, and *E* that my teammates used, and testing where that linear model stops being trustworthy.
 
 **Result:** The linear model is accurate to within 1% for small elevator inputs and stays within 8% up to a 10° elevator input. It predicts the steady-state angle of attack exactly, but overpredicts the steady-state speed change by 18%. The team's pitch controller was designed on the linear model and also worked when flown on my nonlinear model.
 
@@ -131,7 +131,7 @@ I computed them with central finite differences, then changed variables from w t
 
 *Table 2: Open-loop longitudinal modes of the linearized model. Both are stable; the phugoid is very lightly damped.*
 
-**Hand-off to the team:** The two mode frequencies differ by a factor of about 17, so speed barely changes during a quick pitch maneuver. Dropping *u* gives the **reduced model** used for controller design, with x = [α q θ]ᵀ:
+**Hand-off to the team:** The two mode frequencies differ by a factor of about 17, so speed barely changes during a quick pitch maneuver. Dropping *u* gives the reduced model used for controller design, with x = [α q θ]ᵀ:
 
 - A₃ = [−2.021 0.9723 0; −6.954 −2.959 0; 0 1 0]
 - B₃ = [−0.1599; −11.73; 0]
