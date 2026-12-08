@@ -192,7 +192,7 @@ Tim designed a pitch controller with integral action and pitch-rate damping on t
 
 ## Appendix A: Files
 
-{% assign report_pdf = "/assets/files/pitch-perfect/Pitch_Perfect_Final_Report.pdf" | relative_url %} <object data="{{ report_pdf }}#view=FitH" type="application/pdf" width="100%" height="900px" style="border: 1px solid #ccc;">
+{% assign report_pdf = "/assets/Pitch_Perfect_Final_Report.pdf.pdf" | relative_url %} <object data="{{ report_pdf }}#view=FitH" type="application/pdf" width="100%" height="900px" style="border: 1px solid #ccc;">
 
 <iframe src="{{ report_pdf }}#view=FitH" width="100%" height="900px" style="border: none;" title="Pitch Perfect final report"> <p>Your browser can't show the PDF here. <a href="{{ report_pdf }}">Open the final report (PDF)</a>.</p> </iframe> </object>
 
