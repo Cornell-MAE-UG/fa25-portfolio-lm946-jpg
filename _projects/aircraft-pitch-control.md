@@ -43,7 +43,7 @@ imagealt: "Aircraft pitch control of a North American Navion"
 <div class="fmd-meta" markdown="1">
 
 **Course:** MAE 3260: System Dynamics, Cornell University (Fall 2026)<br>
-**Team:** Labhya Mehta, Katelyn Fu, and Timothy<br>
+**Team:** Labhya Mehta, Katelyn Fu, and Timothy Duffy<br>
 **My role:** Nonlinear model of the aircraft<br>
 **Tools:** MATLAB, GNU Octave
 
