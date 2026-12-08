@@ -3,25 +3,57 @@ layout: project
 title: "Pitch Perfect"
 subtitle: "Aircraft Pitch Control of a North American Navion"
 image: /assets/images/apc.png
+imagealt: "Aircraft pitch control of a North American Navion"
 ---
 
 <style>
-  .pp-fig { margin: 1.75em auto; text-align: center; }
-  .pp-fig img { display: block; width: 100%; height: auto; margin: 0 auto; }
-  .pp-fig figcaption, .pp-caption { font-size: 0.9em; color: #555; text-align: center; margin: 0.5em auto 1.5em; max-width: 760px; }
-  table { border-collapse: collapse; width: 100%; margin: 1em 0 0.5em; }
-  th, td { border: 1px solid #bbb; padding: 6px 10px; text-align: left; vertical-align: top; }
-  th { background: #f2f4f7; }
-  .pp-pdf { display: block; width: 100%; height: 900px; border: 1px solid #bbb; }
+  /* Page-specific layout for this project page only */
+  .project-image { float: none; display: block; width: 100%; max-width: 100%; margin: 0 0 2rem 0; }
+  .fmd-meta { font-size: 0.95rem; line-height: 1.75; padding: 0.9rem 0; margin-bottom: 2rem;
+              border-top: 1px solid #d9dbe1; border-bottom: 1px solid #d9dbe1; }
+  .fmd-meta p { margin: 0; }
+  .fmd h2 { font-size: 1.45rem; margin-top: 2.75rem; margin-bottom: 0.9rem; }
+  .fmd h3 { font-size: 1.15rem; margin-top: 2rem; margin-bottom: 0.7rem; }
+  .fmd hr { margin: 2.75rem 0 0; opacity: 0.15; }
+  .fmd p, .fmd li { text-align: left; }
+  .fmd ul { padding-left: 1.2rem; }
+  .fmd li { margin-bottom: 0.35rem; }
+  .fmd figure { margin: 1.25rem 0 1.75rem; }
+  .fmd figure img, .fmd figure video { display: block; width: 100%; border-radius: 6px; }
+  .fmd figcaption { font-size: 0.85rem; color: #6c757d; margin-top: 0.45rem; }
+  .fmd .ratio { margin-bottom: 0.5rem; }
+  .fmd table { font-size: 0.9rem; margin: 1.25rem 0 1.75rem; }
+  .fmd table td:first-child { white-space: nowrap; }
+  .fmd blockquote { margin: 0.75rem 0 1rem; padding: 0.5rem 0.9rem; border-left: 3px solid #3a3f58;
+                    background: #eef0f4; font-family: Georgia, serif; }
+  .fmd blockquote p { margin: 0; }
+
+  /* Additions for this page: bordered tables, centered figures, embedded PDF */
+  .fmd table { border-collapse: collapse; width: 100%; }
+  .fmd th, .fmd td { border: 1px solid #d9dbe1; padding: 6px 10px; text-align: left; vertical-align: top; }
+  .fmd th { background: #f2f4f7; }
+  .fmd figure img { margin: 0 auto; height: auto; }
+  .fmd figcaption, .fmd .pp-caption { text-align: center; }
+  .fmd .pp-caption { font-size: 0.85rem; color: #6c757d; margin: -1.25rem 0 1.75rem; }
+  .pp-pdf { display: block; width: 100%; height: 900px; border: 1px solid #d9dbe1; border-radius: 6px; }
 </style>
 
-Course: MAE 3260: System Dynamics
+<div class="fmd" markdown="1">
+
+<div class="fmd-meta" markdown="1">
+
+**Course:** MAE 3260: System Dynamics, Cornell University (Fall 2026)<br>
+**Team:** Labhya Mehta, Katelyn Fu, and Timothy<br>
+**My role:** Nonlinear model of the aircraft<br>
+**Tools:** MATLAB, GNU Octave
+
+</div>
 
 ## Overview
 
 ### Project goal
 
-Find out how a pitch controller keeps an airplane in straight, level flight despite gusts and noisy sensors, using the North American Navion as the example aircraft. This was the MAE 3260: System Dynamics final group project, completed with Katelyn and Tim.
+Find out how a pitch controller keeps an airplane in straight, level flight despite gusts and noisy sensors, using the North American Navion as the example aircraft. This was the MAE 3260: System Dynamics final group project, completed with Katelyn and Timothy.
 
 ### My role
 
@@ -249,3 +281,5 @@ MATLAB (scripts verified to run in GNU Octave as well). Generative AI (Claude) w
 [1] R. C. Nelson, *Flight Stability and Automatic Control*, 2nd ed. New York, NY, USA: McGraw-Hill, 1998.
 
 [2] G. F. Kline and J. J. Morris, "The stability derivatives of the Navion aircraft estimated by various methods and derived from flight test data," Federal Aviation Administration, Washington, DC, USA, Rep. FAA-RD-71-6, Jan. 1971.
+
+</div>
