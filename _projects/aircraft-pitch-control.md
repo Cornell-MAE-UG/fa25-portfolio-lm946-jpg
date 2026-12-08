@@ -44,7 +44,7 @@ Because the controller is designed on the linear model, the key question in my s
 
 ## 2. Free-Body Diagram and Assumptions
 
-![Free-body diagram of the Navion in the pitch plane]({{ "/assets/images/pitch-perfect/fig1_fbd.png" | relative_url }})
+![Free-body diagram of the Navion in the pitch plane]({{ "/assets/images/navion_fbd.png" | relative_url }})
 *Figure 1: Free-body diagram of the Navion in the pitch plane, drawn in MATLAB (`navion_fbd.m`). All forces act at the CG; angles are exaggerated for clarity.*
 
 Lift *L* acts perpendicular to the flight velocity *V*, drag *D* acts opposite *V*, thrust *T* acts along the body axis *x*<sub>b</sub>, and weight *W* acts straight down. The elevator δe changes the pitching moment *M*. The body axes (*x*<sub>b</sub> forward, *z*<sub>b</sub> down) are fixed at the CG and aligned with the relative wind at trim, so the trim angle of attack α and pitch angle θ are both close to zero.
@@ -96,7 +96,7 @@ Cm depends on α̇, and α̇ depends on ẇ, so the equations look implicit (an 
 
 *Table 1: Navion data at sea-level cruise, from Nelson [1, Table B.1].*
 
-![Block diagram of the nonlinear model]({{ "/assets/images/pitch-perfect/fig2_block_diagram.png" | relative_url }})
+![Block diagram of the nonlinear model]({{ "/assets/images/fig2_block.png" | relative_url }})
 *Figure 2: Block diagram of the nonlinear model. The feedback path is not a controller: it is the physics feeding the states back into the aerodynamics.*
 
 ---
@@ -121,7 +121,7 @@ Writing the model as ẋ = f(x, δe, w<sub>g</sub>), the state-space matrices ar
 
 I computed them with central finite differences, then changed variables from w to α (Δα ≈ Δw/V₀):
 
-![Linearized state-space model]({{ "/assets/images/pitch-perfect/fig3_linear_model.png" | relative_url }})
+![Linearized state-space model]({{ "/assets/images/eq11_matrices.png" | relative_url }})
 *Figure 3: Linearized model about trim (units: ft/s, rad, rad/s). Entries have physical meaning: −32.17 = −g (pitching nose-up tilts weight backward), −6.954 is mostly static stability (Cmα < 0), and −11.73 is elevator effectiveness.*
 
 | Mode | Eigenvalues | ωn (rad/s) | ζ | Period (s) | What the airplane does |
@@ -144,7 +144,7 @@ Its eigenvalues are −2.49 ± 2.56i and 0, because θ is the integral of q. Kat
 
 ### 5.1 Transient response
 
-![Nonlinear vs linear response to elevator doublets]({{ "/assets/images/pitch-perfect/fig4_doublet_validation.png" | relative_url }})
+![Nonlinear vs linear response to elevator doublets]({{ "/assets/images/fig3_validation.png" | relative_url }})
 *Figure 4: Response to elevator doublets of amplitude a (−a for 1 s, then +a for 1 s). (a, b) Nonlinear vs. linear pitch angle. (c) Peak pitch-angle error of the linear model vs. doublet size.*
 
 - For a 1° doublet, the models are indistinguishable (0.8% peak error).
@@ -153,7 +153,7 @@ Its eigenvalues are −2.49 ± 2.56i and 0, because θ is the integral of q. Kat
 
 ### 5.2 Steady-state behavior
 
-![Response to a held elevator step]({{ "/assets/images/pitch-perfect/fig5_held_step.png" | relative_url }})
+![Response to a held elevator step]({{ "/assets/images/fig4_step.png" | relative_url }})
 *Figure 5: Response to a held −1° (trailing-edge-up) elevator step: nonlinear model, full linear model, and reduced 3-state model.*
 
 For a held step, the final-value theorem gives the linear model's new equilibrium: x<sub>ss</sub> = −A⁻¹ B Δδe. For Δδe = −1°:
@@ -172,7 +172,7 @@ Because CL is linear in α, the model never stalls. Results with α perturbation
 
 ## 6. How the Model Was Used by the Team
 
-![Closed-loop simulation]({{ "/assets/images/pitch-perfect/fig6_closed_loop.png" | relative_url }})
+![Closed-loop simulation]({{ "/assets/images/figT_results.png" | relative_url }})
 *Figure 6: Closed-loop simulation from Tim's section, flown on both Katelyn's linear model and my nonlinear model, with sensor noise.*
 
 Tim designed a pitch controller with integral action and pitch-rate damping on the linear model, then flew it on my nonlinear model as a check:
